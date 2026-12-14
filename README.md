@@ -25,4 +25,4 @@ Python (NumPy, PyTorch) · Modelica/Dymola · MATLAB/Simulink · EnergyPlus/Open
 ### Background
 
 - **M.Sc. Energy Engineering**, RWTH Aachen (2026–2028), with an exchange semester at EPFL Lausanne.
-- **B.Sc. Industrial Engineering (Mechanical Engineering)**, with an exchange semester at NUS Singapore.
+- **B.Sc. Business Administration and Mechanical Engineering**, with an exchange semester at NUS Singapore.
